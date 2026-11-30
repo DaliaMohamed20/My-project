@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dalia Mohammed | Student Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Dalia Mohammed 🎀</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="btn btn-outline-custom btn-sm">🌙 Dark Mode</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero text-center">
+  <div class="container">
+    <div class="hero-bow">🎀</div>
+    <img src="dalia.jpeg" alt="Dalia's profile photo" class="profile-img mb-4">
+    <p class="eyebrow">WELCOME TO MY WORLD</p>
+    <h1 class="fw-bold mb-3">Hi, I'm Dalia Mohammed</h1>
+    <h3 class="mb-4">Information Technology <span class="text-gradient">Student</span></h3>
+    <a href="#projects" class="btn btn-custom btn-lg">Explore My Projects</a>
+  </div>
+</header>
+
+<section id="about" class="container py-5">
+  <div class="text-center mb-5">
+    <p class="eyebrow">GET TO KNOW ME</p><h2 class="section-title">About & Skills</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="row g-4 justify-content-center">
+    <div class="col-md-6"><div class="about-box h-100">
+      <h3 class="box-title">About Me</h3>
+      <p class="box-text">I'm Dalia Mohammed, an Information Technology student. I enjoy learning how systems work and combining technology with visual creativity. I am always working to improve my programming skills and create useful technology solutions.</p>
+    </div></div>
+    <div class="col-md-6"><div class="about-box h-100">
+      <h3 class="box-title">Technical Skills</h3>
+      <div class="d-flex flex-wrap gap-2 mt-3">
+        <span class="skill-badge">HTML & CSS</span><span class="skill-badge">JavaScript</span>
+        <span class="skill-badge">Bootstrap</span><span class="skill-badge">UI Design</span>
+        <span class="skill-badge">System Analysis</span><span class="skill-badge">Networking</span>
+      </div>
+    </div></div>
+  </div>
+</section>
+
+<section id="projects" class="container py-5">
+  <div class="text-center mb-4"><p class="eyebrow">MY WORK</p><h2 class="section-title">My Projects</h2><div class="divider"></div></div>
+  <div class="d-flex justify-content-center flex-wrap mb-4 gap-2">
+    <button class="btn btn-outline-custom filter-btn active" data-filter="all">All</button>
+    <button class="btn btn-outline-custom filter-btn" data-filter="web">Web Development</button>
+    <button class="btn btn-outline-custom filter-btn" data-filter="app">Applications</button>
+  </div>
+  <div class="row g-4">
+    <div class="col-md-4 project-item" data-category="web"><div class="card project-card h-100 p-3">
+      <h5 class="fw-bold">Personal Website</h5><p>A personal website built with HTML and CSS.</p>
+      <a href="https://daliamohamed20.github.io/dalia-personal-website/" target="_blank" rel="noopener" class="project-link">Visit My project on GitHub Pages ↗</a>
+      <button class="btn btn-custom mt-auto project-details" data-title="Personal Website" data-description="A simple website that presents personal information and skills using HTML and CSS.">View Details</button>
+    </div></div>
+    <div class="col-md-4 project-item" data-category="app"><div class="card project-card h-100 p-3">
+      <h5 class="fw-bold">Task Management App</h5><p>An app concept for organizing tasks and time.</p>
+      <button class="btn btn-custom mt-auto project-details" data-title="Task Management App" data-description="An app concept that helps users organize daily tasks and track their progress.">View Details</button>
+    </div></div>
+    <div class="col-md-4 project-item" data-category="web"><div class="card project-card h-100 p-3">
+      <h5 class="fw-bold">Educational Platform</h5><p>A concept for an online learning interface.</p>
+      <button class="btn btn-custom mt-auto project-details" data-title="Educational Platform" data-description="A concept for an interface that brings learning materials and student and teacher information together.">View Details</button>
+    </div></div>
+  </div>
+</section>
+
+<section id="contact" class="container py-5">
+  <div class="text-center mb-4"><p class="eyebrow">LET'S CONNECT</p><h2 class="section-title">Contact Me</h2><div class="divider"></div></div>
+  <div class="row justify-content-center"><div class="col-md-6">
+    <form id="contactForm" novalidate>
+      <div class="mb-3"><input type="text" class="form-control" id="name" placeholder="Full Name" aria-label="Full Name" required minlength="2"><div class="invalid-feedback">Please enter your name.</div></div>
+      <div class="mb-3"><input type="email" class="form-control" id="email" placeholder="Email Address" aria-label="Email Address" required><div class="invalid-feedback">Please enter a valid email address.</div></div>
+      <button type="submit" class="btn btn-custom w-100">Send</button>
+    </form>
+  </div></div>
+</section>
+
+<footer class="text-center py-4"> <span>♥</span></footer>
+
+<div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><h5 class="modal-title" id="modalTitle"></h5><button type="button" class="btn-close ms-0" data-bs-dismiss="modal" aria-label="Close"></button></div>
+    <div class="modal-body" id="modalDescription"></div>
+  </div></div>
+</div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
